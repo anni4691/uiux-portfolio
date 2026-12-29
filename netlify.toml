@@ -1,0 +1,23 @@
+[build]
+  command = "mkdir -p dist && cp index.html googlee84d8ee5f0bb943b.html Anikesh-Gadekar.pdf ag-v14.png portfolio-v14.png dist/"
+  publish = "dist"
+
+[[redirects]]
+  from = "/Anikesh_Resume_UIUX.pdf"
+  to = "/Anikesh-Gadekar.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/anikesh_resume_uiux.pdf"
+  to = "/Anikesh-Gadekar.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/images/favicon.png"
+  to = "/ag-v14.png"
+  status = 301
+
+[[redirects]]
+  from = "/favicon.ico"
+  to = "/ag-v14.png"
+  status = 301
